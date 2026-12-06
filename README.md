@@ -1,94 +1,80 @@
 <div align="center">
 
-<!-- Custom Enterprise Header Banner -->
-<img src="./assets/banner.svg" alt="Abhilash Singh — Senior DevSecOps & Azure Platform Engineer" width="100%" />
+<img src="./assets/banner.svg" alt="Abhilash Singh — Senior DevSecOps and Azure Platform Engineer" width="100%" />
 
-<!-- Dynamic Animated Typing Header -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=Senior+DevSecOps+%26+Azure+Platform+Engineer+(10%2B+Years);Azure+Landing+Zones+%7C+Hub-and-Spoke+%7C+Zero-Trust+Networking;Terraform+at+Scale+%7C+Reusable+Modules+%7C+Policy-as-Code;Enterprise+CI%2FCD+(Azure+DevOps+%26+GitHub+Actions);Linux+%7C+Container+Security+%7C+Kubernetes+(AKS)+Platforms" alt="Typing Animation" />
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=Senior+DevOps+%2F+DevSecOps+Engineer+%7C+10%2B+Years;Azure+Landing+Zones+%7C+Governance+%7C+Zero-Trust;Terraform+Infrastructure+%7C+Reusable+Platform+Modules;Azure+DevOps+Pipelines+%7C+GitHub+Actions+%7C+DevSecOps;Cloud+Automation+%7C+Platform+Engineering+%7C+NextOps" alt="Senior DevOps, Azure, Terraform, platform engineering, and DevSecOps" />
 </p>
 
-<!-- Profile Views & Quick Connect Badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abhilashsinghm&label=PROFILE%20VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
-  <a href="mailto:abhilashsingh.metro@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Abhilashsinghm?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore_Work-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-  <img src="https://img.shields.io/badge/Status-Open_for_Senior_%2F_Lead_Roles-059669?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Status" />
+<p>
+  <a href="mailto:abhilashsingh.metro@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abhilash" /></a>
+  <a href="https://github.com/Abhilashsinghm?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Featured%20work-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Browse GitHub repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Abhilashsinghm&label=PROFILE%20VIEWS&color=0078D4&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Availability-Open%20to%20Senior%20%2F%20Lead%20roles-16803C?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Open to senior and lead roles" />
 </p>
 
----
+<p>
+  <a href="https://azure.microsoft.com/"><img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" /></a>
+  <a href="https://azure.microsoft.com/products/devops/"><img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" /></a>
+  <a href="https://developer.hashicorp.com/terraform"><img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" /></a>
+  <img src="https://img.shields.io/badge/Platform%20Engineering-1D4ED8?style=flat-square&logo=kubernetes&logoColor=white" alt="Platform Engineering" />
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
+  <img src="https://img.shields.io/badge/DevSecOps-0F766E?style=flat-square&logo=shieldsdotio&logoColor=white" alt="DevSecOps" />
+</p>
 
-### *"Turning manual, fragile cloud setups into secure, automated, and audit-ready Azure platforms that engineering teams can ship on with confidence."*
-
-[![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://azure.microsoft.com/)
-[![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)](https://azure.microsoft.com/en-us/products/devops/)
-[![Terraform](https://img.shields.io/badge/Terraform_IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://www.terraform.io/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Kubernetes](https://img.shields.io/badge/Kubernetes_AKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
-[![DevSecOps](https://img.shields.io/badge/DevSecOps-Trivy_%26_Gitleaks-0EA5E9?style=for-the-badge&logo=aquasec&logoColor=white)](#-devsecops-ci-cd-golden-path)
-[![Linux](https://img.shields.io/badge/Linux_&_Networking-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#-hub--spoke-zero-trust-networking)
-
----
-
-### 🗺️ Quick Navigation
-[Executive Profile](#-executive-profile--engineering-philosophy) • [Engineering Playbooks](#-featured-engineering-playbooks) • [GitHub Activity](#-live-github-metrics) • [Featured Repos](#-featured-repositories) • [Landing Zone Blueprint](#-azure-landing-zone--governance-blueprint) • [Zero-Trust Networking](#-hub--spoke-zero-trust-networking) • [DevSecOps CI/CD](#-devsecops-ci-cd-golden-path) • [Defense-in-Depth](#-4-tier-defense-in-depth-security-model) • [Technical Arsenal](#%EF%B8%8F-complete-technical-arsenal)
-
----
-
-### 📚 Featured Engineering Playbooks
-| 📘 Playbook | Focus Area | Read |
-| :--- | :--- | :---: |
-| **Azure Landing Zone & CAF Playbook** | Management Groups, Hub-Spoke Networking, Private Link & Policy Guardrails | [Read Playbook](./AZURE_LANDING_ZONE_PLAYBOOK.md) |
-| **Enterprise Terraform Standards** | Typed Module Contracts, Partial Remote State, OIDC & Drift Detection | [Read Standards](./TERRAFORM_ENTERPRISE_STANDARDS.md) |
-| **DevSecOps CI/CD Blueprint** | Shift-Left Scanning (`gitleaks`, `tflint`, `trivy`, `hadolint`) & Container Hardening | [Read Blueprint](./DEVSECOPS_PIPELINE_BLUEPRINT.md) |
+> **I build secure, automated Azure platforms that make delivery more reliable for engineering teams** — from landing-zone foundations and Terraform modules to governed CI/CD and container security.
 
 </div>
 
 ---
 
-## 🎯 Executive Profile & Engineering Philosophy
+## Profile
 
-With **10+ years of hands-on experience** across **Microsoft Azure, Infrastructure as Code, CI/CD automation, Linux, Networking, and Cloud Security**, I build the foundational cloud platforms that product teams rely on every day.
+I am a **Senior DevOps / DevSecOps Engineer with 10+ years of experience**, focused on Microsoft Azure, infrastructure automation, CI/CD, cloud security, Linux, and networking. My work brings platform engineering principles into practice: reusable infrastructure, secure-by-default patterns, clear operational guardrails, and delivery paths teams can use consistently.
 
-```text
-┌───────────────────────────────────────┬──────────────────────────────────────────────┐
-│ Experience & Focus                    │ 10+ Years | Azure Cloud & DevSecOps        │
-│ Core Platform Stack                   │ Azure, Terraform, Azure DevOps, GH Actions   │
-│ Security & Governance Model           │ Zero-Trust, RBAC, Key Vault, Policy-as-Code  │
-│ Shift-Left Quality Gates              │ tfsec, Trivy, TFLint, Hadolint, Gitleaks     │
-│ Compute & Orchestration               │ Linux, Docker Hardening, Kubernetes (AKS)    │
-└───────────────────────────────────────┴──────────────────────────────────────────────┘
-```
+My current portfolio centers on the **NextOps project**: Terraform-based Azure infrastructure, Azure DevOps and GitHub Actions pipelines, a containerized operations dashboard, and practical DevSecOps controls.
 
-- **Security in the First Commit:** Identity (Managed Identity / OIDC), private networking (Bastion / Private Endpoints), and secret scanning belong at commit #1—never bolted on post-incident.
-- **Golden Paths Over Manual Heroics:** If an environment or pipeline is provisioned twice, it belongs in a versioned Terraform module or reusable CI/CD template.
-- **Operational Clarity:** Every platform deliverable includes architecture diagrams, explicit variable contracts, and documented Architectural Decision Records (ADRs).
+| Focus | Areas of practice |
+| :--- | :--- |
+| **Azure platform** | Landing zones, management groups, subscription boundaries, hub-and-spoke networking, Azure Policy, RBAC, Key Vault |
+| **Infrastructure & automation** | Terraform, reusable modules, typed contracts, remote state, PowerShell, Bash |
+| **Delivery engineering** | Azure DevOps Pipelines, GitHub Actions, CI/CD templates, approval-gated deployments, immutable plan-to-apply |
+| **DevSecOps** | Gitleaks, Trivy, tfsec, TFLint, Hadolint, container hardening, shift-left security |
+| **Runtime & operations** | Linux, Docker, Kubernetes / AKS, Nginx, network segmentation, monitoring and operational documentation |
 
----
+### Engineering principles
 
-## 📈 Live GitHub Metrics
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Abhilashsinghm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=091128&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilashsinghm&layout=compact&theme=tokyonight&hide_border=true&bg_color=091128&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
-</div>
+- **Secure from the first commit:** Prefer managed identity or OIDC, least privilege, private connectivity, and automated secret detection over static credentials and late-stage fixes.
+- **Golden paths over repeated manual work:** Make repeatable infrastructure and delivery patterns versioned, reviewable, and reusable.
+- **Operations are part of the design:** Document architecture decisions, module contracts, deployment controls, and recovery expectations alongside implementation.
 
 ---
 
-## 🌟 Featured Repositories
+## Featured engineering work
 
-| Repository | Domain | Key Engineering Highlights | CI Status |
-| :--- | :--- | :--- | :---: |
-| ☁️ [**nextops-infra**](https://github.com/Abhilashsinghm/nextops-infra) | **Azure + Terraform + AzDO** | Modular N-tier Azure infra with Bastion-only SSH, private backend tier, Key Vault RBAC + purge protection, typed module contracts, ADR-001, and AzDO + GH Actions gates. | [![Terraform DevSecOps CI](https://github.com/Abhilashsinghm/nextops-infra/actions/workflows/terraform-ci.yml/badge.svg)](https://github.com/Abhilashsinghm/nextops-infra/actions/workflows/terraform-ci.yml) |
-| 🐳 [**docker-project**](https://github.com/Abhilashsinghm/docker-project) | **Container Security** | Hardened multi-container stack (`nginx-unprivileged` + non-root Node.js 20) with `read_only` rootfs, `cap_drop: [ALL]`, internal bridge network, unit tests, Hadolint, Trivy & Gitleaks. | [![Docker DevSecOps CI](https://github.com/Abhilashsinghm/docker-project/actions/workflows/docker-devsecops-ci.yml/badge.svg)](https://github.com/Abhilashsinghm/docker-project/actions/workflows/docker-devsecops-ci.yml) |
-| 🖥️ [**nextops-dashboard**](https://github.com/Abhilashsinghm/nextops-dashboard) | **App Delivery & CI/CD** | TypeScript/React operations UI packaged in a multi-stage non-root Nginx Docker image (`8080`) with security headers, `.env.example` hygiene, and automated CI. | [![DevSecOps CI](https://github.com/Abhilashsinghm/nextops-dashboard/actions/workflows/devsecops-ci.yml/badge.svg)](https://github.com/Abhilashsinghm/nextops-dashboard/actions/workflows/devsecops-ci.yml) |
+| Project | Focus | What it demonstrates |
+| :--- | :--- | :--- |
+| ☁️ [**nextops-infra**](https://github.com/Abhilashsinghm/nextops-infra) | **Azure · Terraform · Platform Engineering** | Modular Azure network, compute, and Key Vault infrastructure; segmented workload tiers and Bastion-scoped administration; GitHub Actions quality/security checks plus an Azure DevOps pipeline with an approval-gated Terraform plan/apply flow. [![Terraform CI](https://github.com/Abhilashsinghm/nextops-infra/actions/workflows/terraform-ci.yml/badge.svg)](https://github.com/Abhilashsinghm/nextops-infra/actions/workflows/terraform-ci.yml) |
+| 🖥️ [**nextops-dashboard**](https://github.com/Abhilashsinghm/nextops-dashboard) | **NextOps · App delivery · Cloud automation** | TypeScript, React, and Vite operations dashboard packaged in a multi-stage, non-root Nginx image; GitHub Actions checks and Azure deployment workflow. [![DevSecOps CI](https://github.com/Abhilashsinghm/nextops-dashboard/actions/workflows/devsecops-ci.yml/badge.svg)](https://github.com/Abhilashsinghm/nextops-dashboard/actions/workflows/devsecops-ci.yml) |
+| 🐳 [**docker-project**](https://github.com/Abhilashsinghm/docker-project) | **Container security · DevSecOps** | Nginx reverse proxy and Node.js 22 service on an isolated internal network, with non-root execution, read-only filesystems, dropped capabilities, tests, Hadolint, Trivy, and Gitleaks. [![Docker DevSecOps CI](https://github.com/Abhilashsinghm/docker-project/actions/workflows/docker-devsecops-ci.yml/badge.svg)](https://github.com/Abhilashsinghm/docker-project/actions/workflows/docker-devsecops-ci.yml) |
+
+### Engineering playbooks
+
+| Guide | Coverage |
+| :--- | :--- |
+| [**Azure Landing Zone & CAF Playbook**](./AZURE_LANDING_ZONE_PLAYBOOK.md) | Management-group boundaries, hub-and-spoke guardrails, private connectivity, and Azure Policy baseline |
+| [**Enterprise Terraform Standards**](./TERRAFORM_ENTERPRISE_STANDARDS.md) | Typed module contracts, remote state, workload identity, immutable plans, and drift detection |
+| [**DevSecOps CI/CD Blueprint**](./DEVSECOPS_PIPELINE_BLUEPRINT.md) | Shift-left security and quality gates, controlled deployment, and hardened container practices |
 
 ---
 
-## 🏗 Azure Landing Zone & Governance Blueprint
+## Azure platform architecture
 
-Aligned with the **Microsoft Cloud Adoption Framework (CAF)** to separate shared platform services from workload subscriptions with deterministic RBAC and Azure Policy guardrails:
+The following diagrams summarize the patterns documented and demonstrated in the playbooks and project repositories.
+
+### Landing zone and governance
+
+Designed around the **Microsoft Cloud Adoption Framework (CAF)**, separating shared platform services from workload landing zones:
 
 ```mermaid
 graph TD
@@ -96,94 +82,75 @@ graph TD
     Root --> LandingZones[Landing Zones Management Group]
     Root --> Sandbox[Sandbox Management Group]
 
-    Platform --> Conn[Connectivity Subscription<br/>Hub VNet, Azure Firewall, Bastion, Private DNS]
+    Platform --> Conn[Connectivity Subscription<br/>Hub VNet, Firewall, Bastion, Private DNS]
     Platform --> Ident[Identity Subscription<br/>Entra ID Governance, Key Vault, RBAC / PIM]
     Platform --> Mgmt[Management Subscription<br/>Log Analytics, Azure Monitor, Defender for Cloud]
 
-    LandingZones --> Corp[Corp Workloads<br/>Private Endpoints Only]
-    LandingZones --> Online[Online Workloads<br/>WAF / Front Door Ingress]
-
-    Corp --> Prod[Prod Subscription]
-    Corp --> Stage[Stage / Dev Subscriptions]
-
-    classDef root fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#fff;
-    classDef platform fill:#1E3A8A,stroke:#60A5FA,stroke-width:2px,color:#fff;
-    classDef lz fill:#064E3B,stroke:#34D399,stroke-width:2px,color:#fff;
-    classDef sandbox fill:#451A03,stroke:#F59E0B,stroke-width:2px,color:#fff;
-
-    class Root root;
-    class Platform,Conn,Ident,Mgmt platform;
-    class LandingZones,Corp,Online,Prod,Stage lz;
-    class Sandbox sandbox;
+    LandingZones --> Corp[Corp Workloads<br/>Private Endpoints]
+    LandingZones --> Online[Online Workloads<br/>WAF / Front Door]
+    Corp --> Prod[Production]
+    Corp --> NonProd[Development / Staging]
 ```
 
----
+### Hub-and-spoke network security
 
-## 🌐 Hub & Spoke Zero-Trust Networking
-
-Eliminating internet-exposed management ports (`0.0.0.0/0` SSH/RDP) and enforcing tier-to-tier micro-segmentation:
+Centralized ingress and controlled administration; workload tiers are segmented, with private data services:
 
 ```mermaid
 graph TB
     Internet((Internet)) -->|HTTPS 443 / WAF| HubFW
 
-    subgraph Hub[Hub VNet: 10.100.0.0/20]
+    subgraph Hub[Hub VNet]
         HubFW[Azure Firewall / Ingress]
-        Bastion[Azure Bastion Subnet]
-        PrivDNS[Azure Private DNS Zones]
+        Bastion[Azure Bastion]
+        PrivDNS[Private DNS Zones]
     end
 
-    subgraph Spoke[Workload Spoke VNet: 10.0.0.0/16]
-        FE[FE-subnet: 10.0.1.0/24<br/>FE-NSG: 443 + Bastion SSH Only]
-        BE[BE-subnet: 10.0.2.0/24<br/>BE-NSG: App Port from FE Only, No Public IP]
-        DB[DB-subnet: 10.0.3.0/24<br/>Private Endpoints Only]
+    subgraph Spoke[Workload Spoke VNet]
+        FE[Frontend subnet<br/>HTTPS ingress]
+        BE[Backend subnet<br/>No public IP]
+        DB[Data subnet<br/>Private endpoints]
     end
 
-    HubFW -->|Inspected Traffic| FE
-    Bastion -.->|Controlled Admin SSH 22| FE
-    Bastion -.->|Controlled Admin SSH 22| BE
-    FE -->|Port 8000| BE
+    HubFW -->|Inspected traffic| FE
+    Bastion -.->|Controlled administration| FE
+    Bastion -.->|Controlled administration| BE
+    FE -->|Application traffic| BE
     BE -->|Private Link| DB
     DB -.-> PrivDNS
-
-    classDef hub fill:#172554,stroke:#38BDF8,color:#fff;
-    classDef spoke fill:#064E3B,stroke:#34D399,color:#fff;
-    classDef internet fill:#7F1D1D,stroke:#F87171,color:#fff;
-
-    class Internet internet;
-    class Hub,HubFW,Bastion,PrivDNS hub;
-    class Spoke,FE,BE,DB spoke;
 ```
 
----
+### DevSecOps delivery path
 
-## 🔄 DevSecOps CI/CD Golden Path
-
-A multi-stage workflow pattern implemented across **Azure DevOps Pipelines** and **GitHub Actions**:
+The pipeline pattern combines parallel quality and security checks with a reviewed, approval-gated deployment:
 
 ```mermaid
 graph LR
-    PR[Feature Branch + PR] --> Gates
+    PR[Pull request] --> Gates
 
-    subgraph Gates[1. Parallel Shift-Left Gates]
-        Gitleaks[Gitleaks Secret Scan]
-        Lint[TFLint / Hadolint / fmt -check]
-        Sec[Trivy / tfsec IaC & Image Scan]
+    subgraph Gates[Shift-left quality and security gates]
+        Secret[Gitleaks]
+        Lint[Terraform fmt / TFLint / Hadolint]
+        Scan[Trivy / tfsec]
+        Tests[Tests and validation]
     end
 
-    Gates --> Plan[2. Validate & Build<br/>terraform plan -out=tfplan]
-    Plan --> Approve[3. Manual Approval Gate<br/>Protected main Branch]
-    Approve --> Apply[4. Immutable Deploy<br/>Apply Exact Reviewed tfplan]
-
-    classDef gate fill:#1E293B,stroke:#38BDF8,color:#fff;
-    classDef step fill:#0F172A,stroke:#34D399,color:#fff;
-
-    class Gitleaks,Lint,Sec gate;
-    class PR,Plan,Approve,Apply step;
+    Gates --> Plan[Validate and create Terraform plan]
+    Plan --> Review[Review and approval]
+    Review --> Apply[Apply the reviewed plan]
 ```
 
+### Security controls in layers
+
+| Layer | Representative controls |
+| :--- | :--- |
+| **Identity & access** | Managed identity / OIDC, RBAC, Key Vault, no hardcoded credentials |
+| **Network** | No internet-exposed SSH/RDP, Bastion-scoped administration, private backend/data tiers |
+| **Build & delivery** | Gitleaks, Trivy / tfsec, TFLint, Hadolint, protected deployment approvals |
+| **Container runtime** | Non-root users, read-only filesystems, dropped Linux capabilities, isolated networks |
+
 <details>
-<summary><b>💻 Click to view: Enterprise Terraform Module & Typed Contract Pattern</b></summary>
+<summary><strong>Example: typed Terraform Key Vault contract</strong></summary>
 
 ```hcl
 terraform {
@@ -194,11 +161,11 @@ terraform {
       version = "~> 4.0"
     }
   }
-  backend "azurerm" {} # Partial backend injected per environment (dev/stage/prod)
+  backend "azurerm" {}
 }
 
 variable "kv" {
-  description = "Hardened Azure Key Vault configuration with RBAC and purge protection."
+  description = "Hardened Azure Key Vault configuration."
   type = map(object({
     name                       = string
     location                   = string
@@ -210,7 +177,10 @@ variable "kv" {
   }))
 
   validation {
-    condition     = alltrue([for k, v in var.kv : v.soft_delete_retention_days >= 7 && v.soft_delete_retention_days <= 90])
+    condition = alltrue([
+      for vault in values(var.kv) :
+      vault.soft_delete_retention_days >= 7 && vault.soft_delete_retention_days <= 90
+    ])
     error_message = "soft_delete_retention_days must be between 7 and 90."
   }
 }
@@ -220,64 +190,58 @@ variable "kv" {
 
 ---
 
-## 🔒 4-Tier Defense-in-Depth Security Model
+## Tools & technologies
 
-```text
-┌──────────────────────────────────────────────────────────────────────────────────┐
-│ 1. IDENTITY & ACCESS                                                             │
-│ • Keyless CI/CD (OIDC / Managed Identities) & Azure Key Vault RBAC               │
-│ • SSH key authentication enforced; zero hardcoded credentials or static secrets  │
-├──────────────────────────────────────────────────────────────────────────────────┤
-│ 2. NETWORK PERIMETER & SEGMENTATION                                              │
-│ • Zero 0.0.0.0/0 SSH/RDP; Azure Bastion-scoped management access                 │
-│ • Private backend/data subnets with explicit tier-to-tier NSG rules              │
-├──────────────────────────────────────────────────────────────────────────────────┤
-│ 3. SHIFT-LEFT DEVSECOPS GATES                                                    │
-│ • Gitleaks secret detection on every commit & PR                                 │
-│ • Trivy, tfsec, TFLint, and Hadolint enforced before build/plan artifacts        │
-├──────────────────────────────────────────────────────────────────────────────────┤
-│ 4. RUNTIME & CONTAINER HARDENING                                                 │
-│ • Non-root container users, read-only root filesystems, cap_drop: [ALL]          │
-│ • Internal-only backend bridge networks & explicit CPU/memory guardrails         │
-└──────────────────────────────────────────────────────────────────────────────────┘
-```
+<p>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Azure%20Landing%20Zones-005BA1?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Landing Zones" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes%20%2F%20AKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes and AKS" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Trivy" />
+  <img src="https://img.shields.io/badge/tfsec-0284C7?style=for-the-badge&logo=terraform&logoColor=white" alt="tfsec" />
+  <img src="https://img.shields.io/badge/TFLint-5C4EE5?style=for-the-badge&logo=terraform&logoColor=white" alt="TFLint" />
+  <img src="https://img.shields.io/badge/Gitleaks-DC2626?style=for-the-badge&logo=git&logoColor=white" alt="Gitleaks" />
+  <img src="https://img.shields.io/badge/Hadolint-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Hadolint" />
+</p>
 
 ---
 
-## 🛠️ Complete Technical Arsenal
+## GitHub activity
 
 <div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhilashsinghm&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=091128&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" alt="GitHub account statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilashsinghm&layout=compact&theme=tokyonight&hide_border=true&bg_color=091128&title_color=38bdf8&text_color=cbd5e1" alt="Most used languages on GitHub" />
+</div>
 
-### ☁️ Cloud Platforms & Networking
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Azure Landing Zones](https://img.shields.io/badge/Azure_Landing_Zones-005BA1?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Ubuntu_RHEL-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Networking](https://img.shields.io/badge/VNets_NSGs_Bastion_DNS-0EA5E9?style=for-the-badge&logo=cloudflare&logoColor=white)
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=Abhilashsinghm&theme=tokyonight&hide_border=true&background=091128&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" alt="GitHub contribution streak" />
+</div>
 
-### ⚙️ Infrastructure as Code & Automation
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![TFLint](https://img.shields.io/badge/TFLint-5C4EE5?style=for-the-badge&logo=terraform&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash_Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### 🔄 CI/CD, Containers & Kubernetes
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps_Pipelines-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker_&_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes_AKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-### 🔐 DevSecOps & Cloud Security
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasec&logoColor=white)
-![tfsec](https://img.shields.io/badge/tfsec-0284C7?style=for-the-badge&logo=terraform&logoColor=white)
-![Hadolint](https://img.shields.io/badge/Hadolint-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Gitleaks](https://img.shields.io/badge/Gitleaks-DC2626?style=for-the-badge&logo=git&logoColor=white)
-![Key Vault](https://img.shields.io/badge/Azure_Key_Vault-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhilashsinghm&bg_color=091128&color=cbd5e1&line=38bdf8&point=34d399&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
 </div>
 
 ---
 
+## Connect
+
+Interested in **Azure platform engineering, Terraform, DevSecOps, and cloud automation**? I welcome conversations about senior and lead engineering opportunities.
+
+<p>
+  <a href="mailto:abhilashsingh.metro@gmail.com"><img src="https://img.shields.io/badge/Email-abhilashsingh.metro%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abhilash Singh" /></a>
+  <a href="https://github.com/Abhilashsinghm"><img src="https://img.shields.io/badge/GitHub-Abhilashsinghm-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Abhilash Singh on GitHub" /></a>
+</p>
+
 <div align="center">
-  <b>Abhilash Singh</b> • Senior Azure Cloud & DevSecOps Engineer
+  <sub><strong>Abhilash Singh</strong> · Senior DevOps / DevSecOps Engineer · Azure Platform Engineering</sub>
 </div>
