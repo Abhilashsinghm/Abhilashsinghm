@@ -30,8 +30,9 @@ I specialize in turning fragile, manual infrastructure into **repeatable, policy
 
 ### Featured Repositories
 
-- **[nextops-infra](https://github.com/Abhilashsinghm/nextops-infra)** — Modular Terraform Azure infrastructure with Key Vault RBAC, tier-segmented NSGs, remote state backend, and security-gated CI/CD (`tfsec`, `tflint`, `gitleaks`, plan/approval/apply).
-- **[nextops-dashboard](https://github.com/Abhilashsinghm/nextops-dashboard)** — TypeScript/React industrial operations dashboard containerized with multi-stage Docker + Nginx and automated CI/CD to Azure.
+- **[nextops-infra](https://github.com/Abhilashsinghm/nextops-infra)** — Modular Terraform Azure infrastructure with Key Vault RBAC, Bastion-only SSH, tier-segmented NSGs, remote state backend, and security-gated CI/CD (`tfsec`, `tflint`, `trivy`, `gitleaks`).
+- **[docker-project](https://github.com/Abhilashsinghm/docker-project)** — Hardened multi-container stack (unprivileged Nginx + non-root Node.js microservice) with read-only rootfs, internal network isolation, Hadolint, Trivy image scanning, and Gitleaks CI.
+- **[nextops-dashboard](https://github.com/Abhilashsinghm/nextops-dashboard)** — TypeScript/React industrial operations dashboard containerized with non-root Nginx Docker + automated DevSecOps CI.
 
 ---
 
